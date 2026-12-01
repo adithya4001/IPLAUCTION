@@ -73,6 +73,8 @@ npm run dev
 
 ---
 
+Built for **GrowthX × AWS Off Campus** | Code: `ZAZS4D`
+
 ## 🗺️ Future Roadmap
 
 As the project evolves, the focus will shift towards deep sports analytics and data visualization enhancements:
